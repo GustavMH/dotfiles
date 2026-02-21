@@ -1,0 +1,3 @@
+[Trackpoint Buttons Only]
+MatchUdevType=pointingstick
+AttrEventCode=-REL_X;-REL_Y
